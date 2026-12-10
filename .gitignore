@@ -6,7 +6,6 @@ __pycache__/
 Main.py
 BroadcastRequest.py
 Roadmap.md
-CreateAllowList.py
 
 # C extensions
 *.so
