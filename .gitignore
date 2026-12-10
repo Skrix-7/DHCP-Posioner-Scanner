@@ -3,6 +3,11 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+Main.py
+BroadcastRequest.py
+Roadmap.md
+CreateAllowList.py
+
 # C extensions
 *.so
 
